@@ -1,0 +1,17 @@
+{
+  "name": "assginment-4",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Abdallah",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "type": "module",
+    "express": "^5.2.1"
+  },
+  "devDependencies": {}
+}
